@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form Validation</title>
+  <script>
+    function validateForm() {
+      let fname = document.getElementById("fname").value;
+      let lname = document.getElementById("lname").value;
+      let password = document.getElementById("password").value;
+      let email = document.getElementById("email").value;
+      let mobile = document.getElementById("mobile").value;
+      let address = document.getElementById("address").value;
+
+      // Validate First Name
+      let namePattern = /^[A-Za-z]+$/;
+      if (!namePattern.test(fname) || fname.length < 6) {
+        alert("First name must contain only alphabets and be at least 6 characters long.");
+        return false;
+      }
+
+      // Validate Password
+      if (password.length < 6) {
+        alert("Password must be at least 6 characters long.");
+        return false;
+      }
+
+      // Validate Email
+      let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/;
+      if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address (e.g., name@domain.com).");
+        return false;
+      }
+
+      // Validate Mobile Number
+      let mobilePattern = /^[0-9]{10}$/;
+      if (!mobilePattern.test(mobile)) {
+        alert("Mobile number must contain exactly 10 digits.");
+        return false;
+      }
+
+      // Validate Last Name and Address
+      if (lname.trim() === "" || address.trim() === "") {
+        alert("Last name and address cannot be empty.");
+        return false;
+      }
+
+      alert("Registration successful!");
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <h2>Registration Form</h2>
+  <form onsubmit="return validateForm()">
+    <label>First Name:</label>
+    <input type="text" id="fname"><br><br>
+
+    <label>Last Name:</label>
+    <input type="text" id="lname"><br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password"><br><br>
+
+    <label>Email:</label>
+    <input type="text" id="email"><br><br>
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mobile"><br><br>
+
+    <label>Address:</label><br>
+    <textarea id="address" rows="3" cols="25"></textarea><br><br>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form Validation</title>
+  <script>
+    function validateForm() {
+      let fname = document.getElementById("fname").value;
+      let lname = document.getElementById("lname").value;
+      let password = document.getElementById("password").value;
+      let email = document.getElementById("email").value;
+      let mobile = document.getElementById("mobile").value;
+      let address = document.getElementById("address").value;
+
+      // Validate First Name
+      let namePattern = /^[A-Za-z]+$/;
+      if (!namePattern.test(fname) || fname.length < 6) {
+        alert("First name must contain only alphabets and be at least 6 characters long.");
+        return false;
+      }
+
+      // Validate Password
+      if (password.length < 6) {
+        alert("Password must be at least 6 characters long.");
+        return false;
+      }
+
+      // Validate Email
+      let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/;
+      if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address (e.g., name@domain.com).");
+        return false;
+      }
+
+      // Validate Mobile Number
+      let mobilePattern = /^[0-9]{10}$/;
+      if (!mobilePattern.test(mobile)) {
+        alert("Mobile number must contain exactly 10 digits.");
+        return false;
+      }
+
+      // Validate Last Name and Address
+      if (lname.trim() === "" || address.trim() === "") {
+        alert("Last name and address cannot be empty.");
+        return false;
+      }
+
+      alert("Registration successful!");
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <h2>Registration Form</h2>
+  <form onsubmit="return validateForm()">
+    <label>First Name:</label>
+    <input type="text" id="fname"><br><br>
+
+    <label>Last Name:</label>
+    <input type="text" id="lname"><br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password"><br><br>
+
+    <label>Email:</label>
+    <input type="text" id="email"><br><br>
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mobile"><br><br>
+
+    <label>Address:</label><br>
+    <textarea id="address" rows="3" cols="25"></textarea><br><br>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
